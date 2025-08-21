@@ -40,6 +40,12 @@ import { registerUpdateLabel } from './tools/update-label.js'
 import { registerUpdateProject } from './tools/update-project.js'
 import { registerUpdateSection } from './tools/update-section.js'
 import { registerUpdateTask } from './tools/update-task.js'
+import { registerSuggestTask } from './tools/suggest-task.js'
+import { registerGetSuggestions } from './tools/get-suggestions.js'
+import { registerApproveSuggestion } from './tools/approve-suggestion.js'
+import { registerRejectSuggestion } from './tools/reject-suggestion.js'
+import { registerGetContext } from './tools/get-context.js'
+import { registerReviewProgress } from './tools/review-progress.js'
 
 if (!process.env.TODOIST_API_KEY) {
     throw new Error('TODOIST_API_KEY environment variable is required')
@@ -102,6 +108,14 @@ registerGetLabels(server, api)
 registerGetSharedLabels(server, api)
 registerRemoveSharedLabel(server, api)
 registerRenameSharedLabel(server, api)
+
+/* Enhanced Tools */
+registerSuggestTask(server, api)
+registerGetSuggestions(server, api)
+registerApproveSuggestion(server, api)
+registerRejectSuggestion(server, api)
+registerGetContext(server, api)
+registerReviewProgress(server, api)
 
 async function main() {
     const transport = new StdioServerTransport()
