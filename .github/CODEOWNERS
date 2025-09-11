@@ -1,0 +1,65 @@
+# CODEOWNERS file for todoist-mcp repository
+# This file defines ownership for document store components and related files
+
+# Global fallback owner for all files
+* @aaryan-srivastava-glean
+
+# Core API integration - fundamental document store interface
+src/todoist-api.ts @aaryan-srivastava-glean
+src/index.ts @aaryan-srivastava-glean
+
+# Task management tools - primary document type in the store
+src/tools/add-task.ts @aaryan-srivastava-glean
+src/tools/get-task.ts @aaryan-srivastava-glean
+src/tools/get-tasks.ts @aaryan-srivastava-glean
+src/tools/get-tasks-*.ts @aaryan-srivastava-glean
+src/tools/update-task.ts @aaryan-srivastava-glean
+src/tools/delete-task.ts @aaryan-srivastava-glean
+src/tools/close-task.ts @aaryan-srivastava-glean
+src/tools/reopen-task.ts @aaryan-srivastava-glean
+src/tools/move-tasks.ts @aaryan-srivastava-glean
+src/tools/quick-add-task.ts @aaryan-srivastava-glean
+
+# Comment management tools - secondary document type (attached to tasks/projects)
+src/tools/add-comment.ts @aaryan-srivastava-glean
+src/tools/get-comment.ts @aaryan-srivastava-glean
+src/tools/get-comments.ts @aaryan-srivastava-glean
+src/tools/get-task-comments.ts @aaryan-srivastava-glean
+src/tools/get-project-comments.ts @aaryan-srivastava-glean
+src/tools/update-comment.ts @aaryan-srivastava-glean
+src/tools/delete-comment.ts @aaryan-srivastava-glean
+
+# Project management tools - document containers/organizers
+src/tools/add-project.ts @aaryan-srivastava-glean
+src/tools/get-project.ts @aaryan-srivastava-glean
+src/tools/get-projects.ts @aaryan-srivastava-glean
+src/tools/update-project.ts @aaryan-srivastava-glean
+src/tools/delete-project.ts @aaryan-srivastava-glean
+src/tools/get-project-collaborators.ts @aaryan-srivastava-glean
+
+# Section management tools - sub-containers within projects
+src/tools/add-section.ts @aaryan-srivastava-glean
+src/tools/get-section.ts @aaryan-srivastava-glean
+src/tools/get-sections.ts @aaryan-srivastava-glean
+src/tools/update-section.ts @aaryan-srivastava-glean
+src/tools/delete-section.ts @aaryan-srivastava-glean
+
+# Label management tools - document metadata/categorization
+src/tools/add-label.ts @aaryan-srivastava-glean
+src/tools/get-label.ts @aaryan-srivastava-glean
+src/tools/get-labels.ts @aaryan-srivastava-glean
+src/tools/get-shared-labels.ts @aaryan-srivastava-glean
+src/tools/update-label.ts @aaryan-srivastava-glean
+src/tools/delete-label.ts @aaryan-srivastava-glean
+src/tools/remove-shared-label.ts @aaryan-srivastava-glean
+src/tools/rename-shared-label.ts @aaryan-srivastava-glean
+
+# Productivity and analytics tools - document store analytics
+src/tools/get-productivity-stats.ts @aaryan-srivastava-glean
+
+# Utilities supporting document store operations
+src/utils/ @aaryan-srivastava-glean
+
+# Configuration files that affect document store behavior
+package.json @aaryan-srivastava-glean
+tsconfig.json @aaryan-srivastava-glean
